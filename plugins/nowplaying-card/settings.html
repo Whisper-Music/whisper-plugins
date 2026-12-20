@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Сейчас играет — карточка</title>
+<link rel="stylesheet" href="/_sdk/plugin.css">
+<link rel="stylesheet" href="settings.css">
+</head>
+<body>
+<p class="muted" id="hint"></p>
+<label class="opt"><input type="checkbox" id="viz"><span id="vizL"></span></label>
+<label class="opt"><input type="checkbox" id="cover"><span id="coverL"></span></label>
+<div class="grp">
+  <b id="inflT"></b>
+  <div class="seg" id="infl" role="radiogroup">
+    <label><input type="radio" name="infl" value="0"><span id="infl0"></span></label>
+    <label><input type="radio" name="infl" value="1"><span id="infl1"></span></label>
+    <label><input type="radio" name="infl" value="2"><span id="infl2"></span></label>
+  </div>
+  <span class="muted sm" id="inflH"></span>
+</div>
+<div class="grp">
+  <b id="readT"></b>
+  <div class="rng"><input type="range" id="read" min="0" max="100" step="5"><output id="readV"></output></div>
+  <span class="muted sm" id="readH"></span>
+</div>
+<script src="/_sdk/plugin.js"></script>
+<script src="settings.js"></script>
+</body>
+</html>

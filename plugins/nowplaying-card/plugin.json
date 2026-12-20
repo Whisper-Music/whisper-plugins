@@ -1,0 +1,11 @@
+{
+  "id": "nowplaying-card",
+  "name": "Сейчас играет — карточка",
+  "version": "1.2.0",
+  "author": "Whisper",
+  "description": "Большая карточка плеера на рабочем столе: перемотка, перемешивание, лайк; вид подстраивается под стиль.",
+  "permissions": ["widget", "settings", "player", "likes"],
+  "entry": "widget.html",
+  "widget": { "width": 360, "height": 420 },
+  "settings": { "tab": "ui", "title": "Виджет «Сейчас играет — карточка»", "entry": "settings.html" }
+}

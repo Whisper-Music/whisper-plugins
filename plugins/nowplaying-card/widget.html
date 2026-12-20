@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Сейчас играет — карточка</title>
+<link rel="stylesheet" href="/_sdk/plugin.css">
+<link rel="stylesheet" href="widget.css">
+</head>
+<body>
+<div class="np card" id="np">
+  <svg class="deco" viewBox="0 0 360 420" aria-hidden="true">
+    <path class="swoosh" d="M360 190C320 215 270 262 236 338C222 368 214 396 210 420"/>
+    <path class="swoosh" d="M360 250C335 262 306 292 284 332C270 358 262 388 258 420"/>
+  </svg>
+  <div class="top">
+    <div class="art">
+      <img id="cover" alt="" hidden>
+      <canvas id="px" width="64" height="48" hidden></canvas>
+      <div class="ph" id="ph"><svg viewBox="0 0 24 24"><path d="M9 18V6.5l10-2V16M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm10-2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+    </div>
+    <div class="side">
+      <svg class="eq" id="eq" viewBox="0 0 32 36" aria-hidden="true">
+        <rect x="1" y="16" width="4" height="16" rx="2"/><rect x="8" y="8" width="4" height="24" rx="2"/><rect x="15" y="1" width="4" height="31" rx="2"/><rect x="22" y="9" width="4" height="23" rx="2"/><rect x="29" y="17" width="3" height="15" rx="1.5"/>
+      </svg>
+      <i class="hanko" aria-hidden="true">音</i>
+    </div>
+  </div>
+  <div class="meta">
+    <b id="title"></b>
+    <span id="artist"></span>
+  </div>
+  <div class="prog">
+    <div class="bar" id="bar"><i id="fill"></i><u id="knob"></u></div>
+    <div class="times"><span id="pos">0:00</span><span id="dur">0:00</span></div>
+  </div>
+  <div class="ctl">
+    <button id="shuf" class="aux" type="button"><svg viewBox="0 0 24 24"><path d="M3 7h3.5c5 0 6 10 11 10H21M3 17h3.5c1.6 0 2.8-.9 3.8-2.2M21 7h-3.5c-1.8 0-3 .8-4 1.9M18.5 4.5 21 7l-2.5 2.5M18.5 14.5 21 17l-2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button id="prev" class="skip" type="button"><svg viewBox="0 0 24 24"><path d="M6.5 5v14M19 5.5 9.5 12l9.5 6.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+    <button id="play" class="play" type="button"><svg viewBox="0 0 24 24"><path id="playIc" d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></button>
+    <button id="next" class="skip" type="button"><svg viewBox="0 0 24 24"><path d="M17.5 5v14M5 5.5 14.5 12 5 18.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+    <button id="like" class="aux" type="button"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.1 4.1 0 0 1 12 8a4.1 4.1 0 0 1 7.5 2.4c0 5.5-7.5 10.1-7.5 10.1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+    <button id="dis" class="aux" type="button"><svg viewBox="0 0 24 24"><path d="M14 3.5H6.5a1.5 1.5 0 0 0-1.4 1l-2 6.2A1.5 1.5 0 0 0 4.5 12.5H10l-.9 4.3a1.5 1.5 0 0 0 .4 1.4l.9.8 4.6-5.2V3.5ZM17 13V3.5h3.5V13Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" transform="translate(0 1)"/></svg></button>
+  </div>
+</div>
+<p id="denied" class="denied" hidden></p>
+<script src="/_sdk/plugin.js"></script>
+<script src="widget.js"></script>
+</body>
+</html>

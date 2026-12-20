@@ -1,0 +1,16 @@
+{
+  "id": "tv",
+  "name": "Телевизор",
+  "version": "1.1.1",
+  "author": "Whisper",
+  "description": "Вывод звука на телевизор или колонку по DLNA.",
+  "permissions": [
+    "settings",
+    "cast"
+  ],
+  "entry": "index.html",
+  "settings": {
+    "tab": "int",
+    "title": "Подключение к телевизору"
+  }
+}

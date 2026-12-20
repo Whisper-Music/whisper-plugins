@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Студия</title>
+<link rel="stylesheet" href="/_sdk/plugin.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stulayout">
+<div class="stack stumain">
+  <section class="card stucut">
+    <div class="stuhead"><h3>Обрезать трек</h3></div>
+    <button id="stuTake" type="button" class="primary stutake" hidden>Обрезать играющий трек</button>
+    <p id="stuDenied" class="muted stuhint" hidden>Чтобы обрезать треки, студии нужны разрешения «Звук треков» и «Свои треки» — включи их в Настройки → Приложение → «Плагины» → «Разрешения…».</p>
+    <p id="stuEmpty" class="muted stuhint">Включи трек и нажми «Обрезать играющий трек» — или выбери «Обрезать в студии» в меню «⋯» любого трека. Получится своя версия: она сохранится у тебя, её можно лайкнуть, отправить в архив и поделиться ссылкой.</p>
+    <div id="stuEditor" hidden>
+      <div class="stutrack">
+        <img id="stuCover" alt="">
+        <div class="stutx"><b id="stuTitle"></b><span id="stuArtist"></span></div>
+        <button id="stuClose" type="button" class="icon" title="Закрыть трек">✕</button>
+      </div>
+      <div id="stuWave" class="stuwave" title="Тяни границы мышью; колесо — точнее (с Shift — по секунде)">
+        <canvas id="stuCanvas"></canvas>
+        <div id="stuSel" class="stusel"></div>
+        <i class="stuh" data-h="a"></i><i class="stuh" data-h="b"></i>
+        <i id="stuHead" class="stuplay" hidden></i>
+        <p id="stuState" class="stustate" hidden></p>
+      </div>
+      <div class="sturow">
+        <label class="stutime">Начало <input id="stuA" type="text" inputmode="decimal" spellcheck="false"></label>
+        <button id="stuFromNow" type="button" title="Начало — с того места, что звучит сейчас">⇤ отсюда</button>
+        <span class="stulen">длина <b id="stuLen">0 с</b></span>
+        <button id="stuToNow" type="button" title="Конец — на том месте, что звучит сейчас">досюда ⇥</button>
+        <label class="stutime">Конец <input id="stuB" type="text" inputmode="decimal" spellcheck="false"></label>
+      </div>
+      <div class="sturow">
+        <button id="stuPlay" type="button" class="stuplaybtn"></button>
+        <button id="stuTail" type="button" title="Последние 3 секунды отрезка — проверить, где он кончается">Конец отрезка</button>
+        <input id="stuName" class="stuname" type="text" maxlength="200" placeholder="Название версии" spellcheck="false">
+        <button id="stuSave" type="button" class="primary">Сохранить версию</button>
+      </div>
+    </div>
+  </section>
+  <section class="card stumine">
+    <div class="stuhead">
+      <h3>Мои версии</h3>
+      <div id="stuFilter" class="row">
+        <button type="button" class="chip active" data-f="all">Все</button>
+        <button type="button" class="chip" data-f="liked">Любимые</button>
+      </div>
+    </div>
+    <ul id="stuList" class="stulist"></ul>
+    <p id="stuNone" class="muted"></p>
+    <p class="muted stufoot">Лайк, «Переименовать», «Поделиться через архив» и «Удалить» — в меню «⋯» версии в «Лайках» → «Скачанные».</p>
+  </section>
+</div>
+<aside class="card stuside" id="stuSide">
+  <div class="stuhead"><h3>Информация о треке</h3></div>
+  <p id="stuSideEmpty" class="muted stuhint">Выбери «Информация о треке» в меню «⋯» любого трека — или открой трек в студии: здесь появятся темп, тональность, громкость, формат и всё, что известно о файле.</p>
+  <div id="stuSideBody" hidden>
+    <img id="stuSideCover" class="stuscover" alt="">
+    <b id="stuSideTitle" class="stustitle"></b>
+    <span id="stuSideArtist" class="stusartist"></span>
+    <dl id="stuInfo" class="stuinfo"></dl>
+    <p id="stuSideNote" class="muted stufoot" hidden>У своей версии звука для разбора нет — «Открыть исходник в студии» откроет трек Яндекс Музыки.</p>
+  </div>
+</aside>
+</main>
+<script src="/_sdk/plugin.js"></script>
+<script src="i18n.js"></script>
+<script src="info.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

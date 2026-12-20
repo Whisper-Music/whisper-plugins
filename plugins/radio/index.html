@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Радио</title>
+<link rel="stylesheet" href="/_sdk/plugin.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="radio">
+  <header class="head">
+    <h2 id="ttl">Радио</h2>
+    <p class="muted" id="sub"></p>
+  </header>
+  <nav class="chips" id="chips" aria-label="Жанры"></nav>
+  <section class="grid" id="grid"></section>
+  <p class="muted empty" id="empty" hidden></p>
+  <section class="card add" id="addBox">
+    <h3 id="addTtl"></h3>
+    <div class="addrow">
+      <input id="aName" type="text" maxlength="40" autocomplete="off">
+      <input id="aUrl" type="url" autocomplete="off" spellcheck="false">
+      <select id="aGenre"></select>
+      <button id="aGo" class="primary" type="button"></button>
+    </div>
+    <p class="note" id="aNote"></p>
+  </section>
+</main>
+<div class="bar" id="bar" hidden>
+  <div class="logo mini" id="barLogo"><i></i><i></i><i></i><i></i></div>
+  <div class="now">
+    <b id="barName"></b>
+    <span id="barSong"></span>
+  </div>
+  <button id="barPlay" class="icon round" type="button"><svg viewBox="0 0 24 24"><path id="barIc" fill="currentColor" d="M7 6h10v12H7z"/></svg></button>
+</div>
+<script src="/_sdk/plugin.js"></script>
+<script src="stations.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

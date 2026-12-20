@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Сейчас играет</title>
+<link rel="stylesheet" href="/_sdk/plugin.css">
+<link rel="stylesheet" href="widget.css">
+</head>
+<body>
+<div class="np card" id="np">
+  <canvas id="viz" aria-hidden="true"></canvas>
+  <img id="cover" class="cover" alt="" hidden>
+  <div class="info">
+    <b id="title"></b>
+    <span id="artist"></span>
+  </div>
+  <div class="ctl">
+    <button id="prev" class="icon" type="button"><svg viewBox="0 0 24 24"><path d="M6.5 5v14M19 5.5 9.5 12l9.5 6.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+    <button id="play" class="play" type="button"><svg viewBox="0 0 24 24"><path id="playIc" d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></button>
+    <button id="next" class="icon" type="button"><svg viewBox="0 0 24 24"><path d="M17.5 5v14M5 5.5 14.5 12 5 18.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+  </div>
+</div>
+<p id="denied" class="denied" hidden></p>
+<script src="/_sdk/plugin.js"></script>
+<script src="widget.js"></script>
+</body>
+</html>

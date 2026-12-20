@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "nowplaying",
+      "name": "Сейчас играет",
+      "version": "1.1.0",
+      "author": "Whisper",
+      "description": "Мини-плеер на рабочем столе: трек, кнопки и визуализатор.",
+      "permissions": [
+        "widget",
+        "settings",
+        "player"
+      ],
+      "file": "dist/nowplaying.wplug"
+    },
+    {
+      "id": "nowplaying-card",
+      "name": "Сейчас играет — карточка",
+      "version": "1.2.0",
+      "author": "Whisper",
+      "description": "Большая карточка плеера на рабочем столе: перемотка, перемешивание, лайк; вид подстраивается под стиль.",
+      "permissions": [
+        "widget",
+        "settings",
+        "player",
+        "likes"
+      ],
+      "file": "dist/nowplaying-card.wplug"
+    },
+    {
+      "id": "radio",
+      "name": "Радио",
+      "version": "1.1.1",
+      "author": "Whisper",
+      "description": "Станции по жанрам — lofi, chill, synthwave, классика, джаз: своя страница и вкладка «Радио» в «Жанрах и настроениях».",
+      "permissions": [
+        "page"
+      ],
+      "file": "dist/radio.wplug",
+      "preview": "previews/radio.png"
+    },
+    {
+      "id": "studio",
+      "name": "Студия",
+      "version": "1.5.0",
+      "author": "Whisper",
+      "description": "Обрезка треков, информация о треке справа, скачивание и меню по правому клику.",
+      "permissions": [
+        "page",
+        "trackMenu",
+        "player",
+        "audio",
+        "library"
+      ],
+      "file": "dist/studio.wplug",
+      "preview": "previews/studio.png"
+    },
+    {
+      "id": "tv",
+      "name": "Телевизор",
+      "version": "1.1.1",
+      "author": "Whisper",
+      "description": "Вывод звука на телевизор или колонку по DLNA.",
+      "permissions": [
+        "settings",
+        "cast"
+      ],
+      "file": "dist/tv.wplug",
+      "preview": "previews/tv.png"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "studio",
+  "name": "Студия",
+  "version": "1.5.0",
+  "author": "Whisper",
+  "description": "Обрезка треков, информация о треке справа, скачивание и меню по правому клику.",
+  "permissions": [
+    "page",
+    "trackMenu",
+    "player",
+    "audio",
+    "library"
+  ],
+  "entry": "index.html",
+  "page": {
+    "title": "Студия",
+    "icon": "icon.svg"
+  }
+}

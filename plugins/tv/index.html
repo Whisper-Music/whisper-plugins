@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Телевизор</title>
+<link rel="stylesheet" href="/_sdk/plugin.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="muted hint">Телевизор или колонка с DLNA в той же сети. Звук идёт из телевизора, управлять можно и в приложении, и с пульта.</p>
+<div id="list" class="devs" role="radiogroup" aria-label="Телевизор"></div>
+<div class="row">
+  <button id="scan" type="button">Найти телевизоры</button>
+  <button id="off" type="button" hidden>Отключить</button>
+</div>
+<p id="note" class="note"></p>
+<p id="denied" class="note" hidden>Нет разрешения «Вывод на телевизор» — включи его в Настройки → Приложение → «Плагины» → «Разрешения…».</p>
+<script src="/_sdk/plugin.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

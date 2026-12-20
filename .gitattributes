@@ -1,0 +1,5 @@
+# исходники плагинов и список — всегда с LF (pack.mjs собирает одинаково на Windows и в CI)
+plugins/** text eol=lf
+index.json text eol=lf
+*.wplug binary
+*.png binary

@@ -1,0 +1,16 @@
+/* «Телевизор» — плагин Whisper: карточка в Настройках → Интеграции. Заголовок рисует приложение, здесь — содержимое
+   карточки; кнопки — из /_sdk/plugin.css. */
+html, body { overflow: hidden; }
+body { padding: 2px 2px 4px; font-size: 14px; }
+.hint { margin: 0 0 10px; line-height: 1.45; font-size: 13px; }
+.note { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+.note:empty { display: none; }
+.note.on { color: var(--accent); }
+.devs { display: flex; flex-direction: column; gap: 6px; margin-bottom: 10px; }
+.devs:empty { display: none; }
+.dev { justify-content: flex-start; width: 100%; text-align: left; padding: 9px 12px; }
+.dev .dot { flex: none; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--muted); }
+.dev.on { border-color: var(--accent); }
+.dev.on .dot { border-color: var(--accent); background: radial-gradient(circle, var(--accent) 45%, transparent 50%); }
+.dev .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dev small { color: var(--muted); font-size: 12.5px; }

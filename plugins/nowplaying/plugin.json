@@ -1,0 +1,11 @@
+{
+  "id": "nowplaying",
+  "name": "Сейчас играет",
+  "version": "1.1.0",
+  "author": "Whisper",
+  "description": "Мини-плеер на рабочем столе: трек, кнопки и визуализатор.",
+  "permissions": ["widget", "settings", "player"],
+  "entry": "widget.html",
+  "widget": { "width": 340, "height": 96 },
+  "settings": { "tab": "ui", "title": "Виджет «Сейчас играет»", "entry": "settings.html" }
+}
