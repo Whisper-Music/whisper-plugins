@@ -2,13 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Whisper-Music/whisper-yandexmusic/main/docs/readme/header-plugins.svg" width="100%" alt="Whisper Plugins"/>
 
-<p align="center">
-<img src="https://github.com/Whisper-Music/whisper-yandexmusic/raw/main/docs/brand/logo.svg" width="96" alt="Логотип Whisper"/>
-</p>
-
-<p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=20&duration=3200&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&height=45&lines=%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B5%2C%20%D1%87%D0%B5%D0%BC%20%D1%82%D0%B5%D0%BC%D1%8B;%D0%9A%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9%20%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%20%E2%80%94%20%D0%B2%20%D0%BF%D0%B5%D1%81%D0%BE%D1%87%D0%BD%D0%B8%D1%86%D0%B5;%D0%A1%D1%82%D0%B0%D0%B2%D1%8F%D1%82%D1%81%D1%8F%20%D0%B2%20%D0%B4%D0%B2%D0%B0%20%D1%89%D0%B5%D0%BB%D1%87%D0%BA%D0%B0" alt="Больше, чем темы"/>
-</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2-5-232424?style=for-the-badge&labelColor=000000" alt="5 плагинов"/> <img src="https://img.shields.io/badge/%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0-1.3%20%D0%B8%20%D0%BD%D0%BE%D0%B2%D0%B5%D0%B5-222222?style=for-the-badge&labelColor=000000" alt="Яндекс Музыка 1.3 и новее"/> <img src="https://img.shields.io/badge/%D0%92%D0%9A%20%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0-%D1%81%D0%BA%D0%BE%D1%80%D0%BE-232424?style=for-the-badge&labelColor=000000" alt="ВК Музыка — скоро"/>
@@ -16,11 +10,6 @@
 
 <p align="center">
 <a href="https://github.com/Whisper-Music"><img src="https://img.shields.io/badge/%E2%AC%87%20%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-FFFFFF?style=for-the-badge&labelColor=000000" alt="Скачать приложения"/></a>
-</p>
-
-<p align="center">
-Дополнения для приложений Whisper: радио, обрезка треков, телевизор,<br>
-виджеты на рабочем столе — ставь только то, что нужно тебе.
 </p>
 
 <p align="center"><sub><a href="#apps">Где работают</a> · <a href="#install">Как поставить</a> · <a href="#plugins">Плагины</a> · <a href="#safety">Безопасность</a> · <a href="#dev">Свой плагин</a></sub></p>
@@ -90,7 +79,7 @@
 <a id="safety"></a>
 <h3 align="center">🛡️ Безопасность</h3>
 
-<p align="center">Плагин — маленькая веб-страничка, которая работает <b>в песочнице</b>, как темы <code>.wmt</code>, только умеет больше.</p>
+<p align="center">Плагин — маленькая веб-страничка, которая работает <b>в песочнице</b>: видит только то, что ему передало приложение, и только с твоего разрешения.</p>
 
 * **Никогда не видит** файлы на компьютере, токен Яндекса и само окно приложения — только то, что приложение ему передало.
 * **Просит заранее:** всё, что плагину нужно, перечислено в его описании, а при установке ты видишь этот список и соглашаешься с ним.
